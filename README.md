@@ -12,3 +12,5 @@ CS 3773 storefront demo built with Django and SQLite.
 Product images are included in `media/products/`. Their sources and licenses are recorded in `products/image_sources.json` and shown at `/image-credits/`.
 
 Run `python manage.py createsuperuser` if you need the admin interface.
+
+Hosted on: https://larry0702.pythonanywhere.com/
